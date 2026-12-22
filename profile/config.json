@@ -1,0 +1,118 @@
+{
+  "username": "honestyrk",
+  "fullName": "Ramkumar K",
+  "shortName": "RAM",
+  "role": "Freelance web developer, content creator & AI enthusiast",
+  "location": "Mayiladuthurai, India",
+  "photo": "rk profile.jpeg",
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F7DFDA", "#F7C6BF", "#F2A199", "#EA6A62", "#E1141A", "#B20C12", "#6A060A"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#3B090C", "#5A0D12", "#7D1016", "#A41219", "#E1141A", "#F66266", "#FFB4B6"]
+    }
+  },
+  "about": [
+    {
+      "message": "Building modern client websites & animated profile cards",
+      "date": "today"
+    },
+    {
+      "message": "Exploring AI-powered workflows & vibe coding",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Tampro Kitchen & Digital Agency client sites",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Started my web dev journey on GitHub",
+      "date": "Oct 2024"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "visualstudiocode" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "name": "Tampro_kitchen",
+      "url": "https://github.com/honestyrk/Tampro_kitchen",
+      "description": "Client health meals website crafted with modern responsive UI.",
+      "language": "TypeScript",
+      "tags": ["client", "health", "web"]
+    },
+    {
+      "name": "Digital_Agency",
+      "url": "https://github.com/honestyrk/Digital_Agency",
+      "description": "Portfolio site built for a digital agency client showcase.",
+      "language": "JavaScript",
+      "tags": ["agency", "portfolio", "client"]
+    },
+    {
+      "name": "Rk-services",
+      "url": "https://github.com/honestyrk/Rk-services",
+      "description": "Freelance web development service portfolio and landing page.",
+      "language": "JavaScript",
+      "tags": ["freelance", "portfolio", "services"]
+    },
+    {
+      "name": "Ashana-Journeys",
+      "url": "https://github.com/honestyrk/Ashana-Journeys",
+      "description": "Travel website designed and developed for a Malaysian client.",
+      "language": "TypeScript",
+      "tags": ["travel", "client", "ui"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@talkwith.rk",
+      "url": "https://instagram.com/talkwith.rk",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@honestyrk",
+      "url": "https://github.com/honestyrk",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/devrk",
+      "url": "https://www.linkedin.com/in/devrk/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "honestyrk@gmail.com",
+      "url": "mailto:honestyrk@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
